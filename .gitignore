@@ -30,3 +30,9 @@ dist-ssr
 .impeccable/mocks/
 .impeccable/hook.cache.json
 .impeccable/config.local.json
+
+# Herramientas de agente instaladas localmente (impeccable)
+.agents/
+.claude/
+.codex/
+skills-lock.json
